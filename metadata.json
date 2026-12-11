@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix Remix Sastra Invoice",
+  "description": "Create professional bilingual Khmer and English invoices with 10 customizable templates, live A4 preview, PDF printing, and saved invoice history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
